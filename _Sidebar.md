@@ -5,3 +5,4 @@
 ## Эвенты
 
 * [discordEnhancer](https://github.com/RikZun/Re-Jill/wiki/discordEnhancer)
+* [roll](https://github.com/RikZun/Re-Jill/wiki/Roll)
